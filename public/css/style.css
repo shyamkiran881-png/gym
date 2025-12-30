@@ -1,0 +1,198 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body styling */
+body {
+    background-color: #121212; /* Dark background */
+    color: #E0E0E0; /* Light grey text */
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #1C1C1C; /* Darker black */
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #FFD700; /* Gold line */
+}
+
+header h1 {
+    color: #FFD700; /* Gold text */
+    margin-bottom: 10px;
+}
+
+header nav a {
+    color: #E0E0E0;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #FFD700;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #1C1C1C;
+}
+
+.hero h2 {
+    color: #FFD700;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #C0C0C0; /* Light grey */
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.hero .btn {
+    display: inline-block;
+    background-color: #FFD700;
+    color: #1C1C1C;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+}
+
+.hero .btn:hover {
+    background-color: #E6BE00;
+    color: #121212;
+}
+
+/* Workouts section */
+.workouts {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #1C1C1C;
+}
+
+.workouts h2 {
+    color: #FFD700;
+    margin-bottom: 30px;
+}
+
+.workout-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #2A2A2A; /* Dark grey card */
+    padding: 25px;
+    border-radius: 10px;
+    width: 220px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card h3 {
+    color: #FFD700;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #C0C0C0;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+}
+
+/* Form styling (Login & Register) */
+.form-container {
+    max-width: 400px;
+    margin: 60px auto;
+    background-color: #1C1C1C;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.form-container h2 {
+    color: #FFD700;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-container input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background-color: #2A2A2A;
+    color: #E0E0E0;
+}
+
+.form-container input:focus {
+    border-color: #FFD700;
+    outline: none;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #FFD700;
+    color: #1C1C1C;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.form-container button:hover {
+    background-color: #E6BE00;
+    color: #121212;
+}
+
+.form-container p {
+    text-align: center;
+    color: #C0C0C0;
+}
+
+.form-container a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.form-container a:hover {
+    color: #E6BE00;
+}
+
+/* Dashboard styling */
+h2, h3 {
+    color: #FFD700;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #C0C0C0;
+    margin-bottom: 10px;
+}
+
+canvas {
+    margin-top: 30px;
+    background-color: #2A2A2A;
+    border-radius: 10px;
+    padding: 15px;
+}

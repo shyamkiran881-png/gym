@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Register</h2>
+        <form action="/register" method="POST">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="number" name="age" placeholder="Age" required>
+            <input type="text" name="village" placeholder="Village" required>
+            <input type="number" step="0.01" name="membership_amount" placeholder="Membership Amount" required>
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Register</button>
+            <input type="number" step="0.1" name="weight" placeholder="Weight (kg)" required>
+            <input type="number" step="0.01" name="height" placeholder="Height (m)" required>
+        </form>
+    </div>
+</body>
+</html>
